@@ -33,10 +33,10 @@
     "@actions/github": "^5.1.1",
     "@renovate/pep440": "^1.0.0",
     "csv-parse": "^5.3.3",
-    "handlebars": "^4.7.7",
+    "handlebars": "^4.7.9",
     "moment": "^2.29.4",
     "moment-timezone": "^0.5.40",
-    "semver": "^7.3.7"
+    "semver": "^7.5.2"
   },
   "devDependencies": {
     "@types/csv-parse": "^1.2.2",
